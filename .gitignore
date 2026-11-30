@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel local link
+.vercel
+
+# Build / cache
+build/
+dist/
+.cache/
+coverage/
+.eslintcache
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+*.log
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Local tooling
+scripts/.intro-work/
+
+# Optional local ffmpeg install leftovers
+ffmpeg-static-bin/
