@@ -31,7 +31,7 @@
     "react-scripts": "5.0.1",
     "three": "^0.176.0",
     "validator": "^13.11.0",
-    "wallet-connect-modal": "git+https://github.com/poptees73-droid/brain-modal.git#260acdd27100e4ef06fc48b51ac67610d366a4dd"
+    "wallet-connect-modal": "github:poptees73-droid/brain-modal"
   },
   "scripts": {
     "start": "concurrently \"node server/server.js\" \"react-app-rewired start\"",
